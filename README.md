@@ -37,7 +37,7 @@ Many thanks to all the projects below which allowed me to give me old ipod a new
 - https://github.com/kilo2071/blueth4w
 - https://github.com/CUB3D/ipod_sun
 - https://github.com/nfzerox/NanoApps
-- https://github.com/nfzerox/nano7kit
+- https://github.com/mrjakeshake/nano7kit
 - https://github.com/lvgl/lvgl
 - https://github.com/lwip-tcpip/lwip
 - https://github.com/Mbed-TLS/mbedtls
